@@ -3,6 +3,15 @@
 DH Character Manager is a Daggerheart™ Compatible browser app for creating
 characters, advancing them, and playing from a digital sheet.
 
+## Get started
+
+[Open DH Character Manager in your browser](https://lambertlb.github.io/dh-character-manager/dist/dh-character-manager.html).
+
+On first use, go to **Settings → Import rules** to load the rules from the
+official sources. Use **Export App Help** in Settings to save `DH_APP_HELP.md`.
+Upload that file to your favorite AI assistant and ask it to guide you through
+creating a character, leveling up, or using the sheet during play.
+
 ## What it does
 
 - Guides character creation, including class, ancestry, community, equipment,
@@ -24,7 +33,7 @@ web hosting. Use **Import rules** to compile the Daggerheart SRD and character
 sheet sources. The browser saves verified rules for later sessions.
 
 For a local build, install dependencies with `npm ci` and run `npm run build`.
-The first native build downloads the three official PDFs and verifies their pinned hashes before compiling the corpus and staging the single HTML file. Authoring PDFs live in ignored `.pack-build/source-pdfs/`; private authoring originals remain outside the public source set. No publisher PDF or full compiled publisher model is tracked. Native regression checks use reviewed model/body hashes, collection counts, and fresh independent replay.
+The first native build downloads the three official PDFs and verifies their pinned hashes before compiling the corpus and staging the single HTML file. Authoring PDFs live in ignored `.pack-build/source-pdfs/`; private authoring originals remain outside the public source set. Native regression checks use reviewed model/body hashes, collection counts, and fresh independent replay.
 
 `npm test` and `npm run test:coverage` need no PDFs or network. `npm run test:integration` and `npm run test:pack` fetch a fresh verified source set for each run and remove its private scratch directory afterward. They require network access and never depend on a pre-existing source cache.
 
@@ -55,6 +64,11 @@ See [internal tools](tools/README.md) for build commands and [UiTasks.md](UiTask
 for active work.
 
 ## Licensing
+
+The repository ships the app, compiler, compatibility metadata, and original
+App Help. Publisher PDFs, compiled rules packs, and generated SRD Markdown are
+excluded from the repository. Your browser fetches the official PDFs when you
+import rules and generates the rules pack and SRD Help locally.
 
 The project's original code is available under the [MIT License](LICENSE).
 Daggerheart rules and other publisher material remain subject to their
