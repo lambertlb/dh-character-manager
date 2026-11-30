@@ -96,12 +96,12 @@ game-specific identifiers remain in the distribution.
 - [x] After RC3B through RC3G are resolved, rebuild the standalone HTML from
   the final release source. Verify the content audit and software notices in
   that exact file and record the source commit and HTML SHA-256.
-- [ ] Prepare the final clean-history snapshot and verify it against the
+- [x] Prepare the final clean-history snapshot and verify it against the
   [release checklist](docs/licensing-compliance.md#required-release-evidence).
-- [ ] Obtain explicit authorization before replacing the GitHub repository or
+- [x] Obtain explicit authorization before replacing the GitHub repository or
   changing its visibility. Publish the verified snapshot under the agreed
   repository name.
-- [ ] Confirm the hosted HTML matches the verified build and finish the iPad
+- [x] Confirm the hosted HTML matches the verified build and finish the iPad
   import, reload, and export checks if they remain open.
 
 The local `dh-character-manager.html` candidate was rebuilt from source commit
@@ -110,5 +110,8 @@ The local `dh-character-manager.html` candidate was rebuilt from source commit
 The exact-file content and software-notice audit passed. Browser checks covered
 rules import, reload, and help export. All 23 pack tests passed.
 
-A local draft source archive includes the verified HTML and omits Git history
-and the previous standalone build.
+Published the clean-history snapshot as `4c208a6` in the public
+[dh-character-manager repository](https://github.com/lambertlb/dh-character-manager).
+The [GitHub Pages build](https://lambertlb.github.io/dh-character-manager/dist/dh-character-manager.html)
+matched the verified HTML byte for byte. The project owner confirmed that rules
+import, persistence after reload, and SRD Help export worked on iPad.
