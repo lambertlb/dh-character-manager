@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "stages": {
+    "retained": {
+      "privateInputs": [
+        {
+          "path": "docs/srd-interpretation-manifest.json",
+          "sha256": "687429a32017ebc62bb2f2accb24bddc340222361bfc63e3f8251b2a75eeb0cb"
+        },
+        {
+          "path": "tools/pack_metadata/advanced-forms.json",
+          "sha256": "60aef4942b1163f1171a72d5d8501b74c6b7a99aecedce81f78188cc373058e1"
+        },
+        {
+          "path": "tools/pack_metadata/runtime-actions.json",
+          "sha256": "53b9a98f82150b15547846c5041b791a378acbe07fbfa21e4222dce4810153df"
+        }
+      ],
+      "publicInputs": [
+        {
+          "path": "docs/compiler-format-profiles.json",
+          "sha256": "c74dadc1073c666356b7300893492a4fc7cb076a3e4f3ec3dccab91f55f1f368"
+        },
+        {
+          "path": "docs/srd-interpretation-manifest.json",
+          "sha256": "224557767c62b87d6d09e8ad32469a805942c9ee06a44a8376d0e77e00348d77"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "423771a1ef3c19a60cc24dfe9736033f132f929e4f218f403d7c0bf9b2d6fbaf"
+        },
+        {
+          "path": "shared/scalar-definitions.json",
+          "sha256": "06bf9b611e3b72943c8d20f3170a979bde70b97342298bae204af832c1137646"
+        },
+        {
+          "path": "src/app/classFeatureModulePackReadModel.ts",
+          "sha256": "9c0f8adeb4fddf20f96a1245edc43e7b2c8da8d2b178229b393988dcc160c55c"
+        },
+        {
+          "path": "src/app/enhancements/enhancementTemplateCodec.ts",
+          "sha256": "13b2562cb492ab71f4f29ddc66803a918cb2a360006968baa854f5db181cb9e1"
+        },
+        {
+          "path": "src/app/enhancements/featureActionCodec.ts",
+          "sha256": "8b9957513d659c42057f350b4365b59340e0a02c987384a9cb81e7bf56d97e7a"
+        },
+        {
+          "path": "src/app/enhancements/moduleEnhancementCodec.ts",
+          "sha256": "5adf5024ef87f1f75633dc8b4eb363996da16c2242684d506e16d3f41617f62f"
+        },
+        {
+          "path": "src/app/enhancements/moduleStructureCodec.ts",
+          "sha256": "f01ca280a8a2af0f96a6b1566aa74349863fb85854b87980f51b1691b8b5c5e0"
+        },
+        {
+          "path": "src/app/managers/BaseManager.ts",
+          "sha256": "e1b3120042c71feff50ccc9a53b85498eb1a67da489b55cc78bf6c0075ee0387"
+        },
+        {
+          "path": "src/app/managers/structuralEquality.ts",
+          "sha256": "854f6685b53fb7f3a60478ae1e37583cd6e506c25ad8374e74ef031bfdb7d3ec"
+        },
+        {
+          "path": "src/app/readModelParsing.ts",
+          "sha256": "be0ffcc8c25b9a0a32def01d5c1871e5aa804ddcce5494322dedd2a0f043db13"
+        },
+        {
+          "path": "src/app/scalars/contracts.ts",
+          "sha256": "755b73735d01c55e386cd62a7302ef95c47662ef93e1dc9e1172b39770c2575a"
+        },
+        {
+          "path": "src/app/scalars/scalarDefinitions.generated.ts",
+          "sha256": "4e36b4e0f0b5f7f15b9398bedd34f300fce36d9d23609a16060d754c1af51f5d"
+        },
+        {
+          "path": "src/app/types.ts",
+          "sha256": "b0e51324375d4d5aa3e68efccfac7251127a6817541da4045c4a9ced63150d98"
+        },
+        {
+          "path": "src/compiler/contracts/metadata.ts",
+          "sha256": "3a3fdd6033af8ec109221cfbfaa818d7c0f4a212ca4210f77a01b45fc49bc006"
+        },
+        {
+          "path": "src/compiler/contracts/records.ts",
+          "sha256": "633862bd790e3eef34e4791411da97105045fc5cfe099c3908f46f46de4cf536"
+        },
+        {
+          "path": "src/compiler/contracts/retained.ts",
+          "sha256": "3f58c52b7eb8fbe7e8d9e61ffdce08f63ebefbca48f79ce0f50becb78bd0227d"
+        },
+        {
+          "path": "src/compiler/contracts/sheets.ts",
+          "sha256": "83e27fa6fbd3261364171d2de2f1778250b4d193d7b1c2a664136bf40ad525cf"
+        },
+        {
+          "path": "src/compiler/contracts/source.ts",
+          "sha256": "28e8f766f869a32b99f31578855e5c172d2f5972045e5f57f9f2786de425caa7"
+        },
+        {
+          "path": "src/compiler/driver/SourceInterpretationDriver.ts",
+          "sha256": "bba794602fcfd0aef3138a75ba9964cf88a4eba420dce4181df0a7b07303a08d"
+        },
+        {
+          "path": "src/compiler/merging/advancementMetadata.ts",
+          "sha256": "33ad90040788d1ad6df2053946b1911603eb5a466f22a4a11027401f323144d9"
+        },
+        {
+          "path": "src/compiler/merging/classMetadata.ts",
+          "sha256": "72c14623ea7963b8bd13a5dae790a14f459f4d0110c4e20e5a768c5a35a37ed3"
+        },
+        {
+          "path": "src/compiler/merging/companionMetadata.ts",
+          "sha256": "d111d0a0308e973677b2eaccec391bed44f0afbfc5c80b50a742ffd7e4f2d0c5"
+        },
+        {
+          "path": "src/compiler/merging/externalMetadata.ts",
+          "sha256": "e792e1017c098e500d9784ab94165c194e59f1f561297ebff93a87d399201a88"
+        },
+        {
+          "path": "src/compiler/merging/featureEquipmentMetadata.ts",
+          "sha256": "4efc37c9c791dcfc4830444706c30216ebd8f436199f4ee29ca5405f15304f8b"
+        },
+        {
+          "path": "src/compiler/merging/featureMetadata.ts",
+          "sha256": "5fb51b9377cae7371664fa44d6b0cc729a3ab2a62f1b9950c2a46b9fc63846e1"
+        },
+        {
+          "path": "src/compiler/merging/itemMetadata.ts",
+          "sha256": "911ad740a0a79da23788a88a7b81c3e4522e505066b681febfde4a3a2b3db89d"
+        },
+        {
+          "path": "src/compiler/merging/metadataBindings.ts",
+          "sha256": "b9e663fcc8146e1d883749bfc65ff268565f3802988453b0d070c18d9bd6df4a"
+        },
+        {
+          "path": "src/compiler/merging/metadataMerger.ts",
+          "sha256": "add72a5837650b581cec20b59a2c70f662a191126d3461823aec5da94306caab"
+        },
+        {
+          "path": "src/compiler/merging/metadataOwner.ts",
+          "sha256": "322f79aede15c8821f423739752c5a6fc6cbbc016cefdb7b5982e574578b6c42"
+        },
+        {
+          "path": "src/compiler/merging/metadataValidation.ts",
+          "sha256": "c3ad995b38705fc1e5d14c6af66e20740c2f19e4fc6d0a62aeb4e88f8a74c426"
+        },
+        {
+          "path": "src/compiler/merging/sourceCompatibility.ts",
+          "sha256": "9e0640ca9bc0347864a7b7c9970917f2e2e4421751e2e903afe78e235b657a45"
+        },
+        {
+          "path": "src/compiler/normalization/formatDetector.ts",
+          "sha256": "71861223479c5f68edd34eba640f03a2f14833eba86f96f0cbc6d28e301f5953"
+        },
+        {
+          "path": "src/compiler/normalization/markdown.ts",
+          "sha256": "4b3a9f0132183a796bb1de11ec423d64d8445ca4530cdfb9b608df4315d29aa4"
+        },
+        {
+          "path": "src/compiler/normalization/normalizeSource.ts",
+          "sha256": "edae478f1345643899ca9a937c64871a23521296d587b6876ed2de2fb84c77cf"
+        },
+        {
+          "path": "src/compiler/normalization/repairs.ts",
+          "sha256": "8eb5b8c629fe9998c5fe2809c5e2fb146fc9557cd27e8007b5af713dff86d368"
+        },
+        {
+          "path": "src/compiler/normalization/sourceDigest.ts",
+          "sha256": "a25da3b94149a80ba25e4f729fad6e311df0a015bf63a194805b993ed7a79e10"
+        },
+        {
+          "path": "src/compiler/normalization/types.ts",
+          "sha256": "612525099e13998a4682a4dab21f76c7b0ba7a2af4f96ab0436f8a885e39030b"
+        },
+        {
+          "path": "src/compiler/reading/markdownReader.ts",
+          "sha256": "aeab077cef7e3e77d06a7db6a61d41fa84dbf6eb3982df24d697f1e18ea529d2"
+        },
+        {
+          "path": "src/compiler/reading/markdownSyntax.ts",
+          "sha256": "b545519815a68d4b542321da2bdb65744888e274cf9abeb6f020a8c98844bf01"
+        },
+        {
+          "path": "src/compiler/reconstruction/cardContent.ts",
+          "sha256": "f2328fe16d4f24f5c8f8ee62f46591d067e93cd36c9e92d91932bd1f1af1ec4c"
+        },
+        {
+          "path": "src/compiler/reconstruction/classRecords.ts",
+          "sha256": "daf2c12a41182e2ab43afe79f873ddd272350372a5432b94646145c902946a34"
+        },
+        {
+          "path": "src/compiler/reconstruction/equipmentRecords.ts",
+          "sha256": "b0bf1e090f33e996106c2e0d96de7fa7dc6464e7ec8c0b8f3ffc3c90d747bca7"
+        },
+        {
+          "path": "src/compiler/reconstruction/externalRecords.ts",
+          "sha256": "eb5ea33b564359d04e0624e1d4f9abe5e295e3ab02f50c4f9b57efc812ec3178"
+        },
+        {
+          "path": "src/compiler/reconstruction/proseRecords.ts",
+          "sha256": "bedb903e3a35c3e1d5d75973a19ea5d6b223a6cd42b990e2fcb589fa4fc4445f"
+        },
+        {
+          "path": "src/compiler/reconstruction/recordIdentity.ts",
+          "sha256": "3b5f2db431e10cc6e0c06eb75fb2bbfc0ae41dace502db2c00441a7d3de0a50c"
+        },
+        {
+          "path": "src/compiler/reconstruction/recordReconstructor.ts",
+          "sha256": "0dc7080bdc54fe1612c0582902a4a64c69961315969134afa98409c09f16428f"
+        },
+        {
+          "path": "src/compiler/reconstruction/sourceAggregation.ts",
+          "sha256": "d4d7f8703b5f844f11a4421c9259359e3daae3628345adcad48eca9e19b44ff4"
+        },
+        {
+          "path": "src/compiler/reconstruction/sourceItems.ts",
+          "sha256": "5e246faa404747a42d7a2822b77ab1e3c962986ea5bd24e6c6dc7b7ab1475be1"
+        },
+        {
+          "path": "src/compiler/reconstruction/sourcePartsLookup.ts",
+          "sha256": "0300e4f978c84aedfe7bc40af6d976da73d62faf3a231b6016f65b11cb990fa5"
+        },
+        {
+          "path": "src/compiler/retained/retainedFingerprint.ts",
+          "sha256": "fe901ec7fc853a3cff03d002467f96ae0903b11736b2d03efb8e2edb2bd6c6d2"
+        },
+        {
+          "path": "src/compiler/retained/retainedMetadataPreparer.ts",
+          "sha256": "ea5273da2594f60c81c8bb69eb2f603e97ecd7a50ec9581f46e15c882c68ea2e"
+        },
+        {
+          "path": "src/compiler/retained/retainedMetadataResolver.ts",
+          "sha256": "786a83be77014cbc20a3c2912e95d52f3511ced56d87b53f8f2145c34453516f"
+        },
+        {
+          "path": "src/compiler/retained/retainedMetadataValidation.ts",
+          "sha256": "67fa1fc3216b378dffd186223183f9b47bb426cd4a4d452be936bb5fd5dc878d"
+        },
+        {
+          "path": "src/compiler/sheets/sheetAssociation.ts",
+          "sha256": "e75be673ec3145f8fdd1ddc5248eb6d76af26506cb5b05414fd44d2152fe292c"
+        },
+        {
+          "path": "src/compiler/sheets/sheetParsing.ts",
+          "sha256": "12f329b4033fbc6e107e29b8cf485c8a344ec14418c29742b0af03c1ee262e5f"
+        },
+        {
+          "path": "src/compiler/sheets/sheetSourceReconstructor.ts",
+          "sha256": "0a28210c8faef4767090f15d87cc81d4a14f53e9123eeac6238dbfcb8fedd270"
+        },
+        {
+          "path": "tools/pack_metadata/retained-display-bindings.json",
+          "sha256": "e6a3667398d3001be44e9fb53746a47e8d77648a98c2e2bff19b82bad0950ff5"
+        },
+        {
+          "path": "tools/pack_metadata/srd-interpreted.json",
+          "sha256": "c09c8e026d30d890394dff1ae44fdb9e2a9f430867f9587b78955cb69e9e00a0"
+        },
+        {
+          "path": "tools/preparation_receipts.mjs",
+          "sha256": "1dde64627fcdfa7afef64f40357f7e51da3114f57321079fb8914e4ef8f68404"
+        },
+        {
+          "path": "tools/prepare_retained_metadata.mjs",
+          "sha256": "d088fb822e698d4d84af18e1f1b4cb2a02c8baf0eb0e5bc7696f5ff92467b753"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "tools/pack_metadata/retained-prepared.json",
+          "sha256": "587f778959f49eb55add631b9e31927a0ffe349d22e25ad88c05541db1a8c86f"
+        },
+        {
+          "path": "tools/pack_metadata/retained-release-inventory.json",
+          "sha256": "bedb17d24c73954cdd691941362b29a0ecc81e3032c5e0c79ca08874b5524c9f"
+        }
+      ]
+    },
+    "compatibility": {
+      "privateInputs": [
+        {
+          "path": "docs/srd-interpretation-manifest.json",
+          "sha256": "687429a32017ebc62bb2f2accb24bddc340222361bfc63e3f8251b2a75eeb0cb"
+        },
+        {
+          "path": "tools/pack_metadata/advanced-forms.json",
+          "sha256": "60aef4942b1163f1171a72d5d8501b74c6b7a99aecedce81f78188cc373058e1"
+        },
+        {
+          "path": "tools/pack_metadata/runtime-actions.json",
+          "sha256": "53b9a98f82150b15547846c5041b791a378acbe07fbfa21e4222dce4810153df"
+        }
+      ],
+      "publicInputs": [
+        {
+          "path": "docs/compiler-format-profiles.json",
+          "sha256": "c74dadc1073c666356b7300893492a4fc7cb076a3e4f3ec3dccab91f55f1f368"
+        },
+        {
+          "path": "docs/srd-interpretation-manifest.json",
+          "sha256": "224557767c62b87d6d09e8ad32469a805942c9ee06a44a8376d0e77e00348d77"
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "423771a1ef3c19a60cc24dfe9736033f132f929e4f218f403d7c0bf9b2d6fbaf"
+        },
+        {
+          "path": "package.json",
+          "sha256": "a7b299b5821a857b03fdb77ca20b86ddc1d1f409088c0a80d9452e2b5bab00e9"
+        },
+        {
+          "path": "shared/scalar-definitions.json",
+          "sha256": "06bf9b611e3b72943c8d20f3170a979bde70b97342298bae204af832c1137646"
+        },
+        {
+          "path": "src/app/classFeatureModulePackReadModel.ts",
+          "sha256": "9c0f8adeb4fddf20f96a1245edc43e7b2c8da8d2b178229b393988dcc160c55c"
+        },
+        {
+          "path": "src/app/enhancements/enhancementTemplateCodec.ts",
+          "sha256": "13b2562cb492ab71f4f29ddc66803a918cb2a360006968baa854f5db181cb9e1"
+        },
+        {
+          "path": "src/app/enhancements/featureActionCodec.ts",
+          "sha256": "8b9957513d659c42057f350b4365b59340e0a02c987384a9cb81e7bf56d97e7a"
+        },
+        {
+          "path": "src/app/enhancements/moduleEnhancementCodec.ts",
+          "sha256": "5adf5024ef87f1f75633dc8b4eb363996da16c2242684d506e16d3f41617f62f"
+        },
+        {
+          "path": "src/app/enhancements/moduleStructureCodec.ts",
+          "sha256": "f01ca280a8a2af0f96a6b1566aa74349863fb85854b87980f51b1691b8b5c5e0"
+        },
+        {
+          "path": "src/app/managers/BaseManager.ts",
+          "sha256": "e1b3120042c71feff50ccc9a53b85498eb1a67da489b55cc78bf6c0075ee0387"
+        },
+        {
+          "path": "src/app/managers/structuralEquality.ts",
+          "sha256": "854f6685b53fb7f3a60478ae1e37583cd6e506c25ad8374e74ef031bfdb7d3ec"
+        },
+        {
+          "path": "src/app/readModelParsing.ts",
+          "sha256": "be0ffcc8c25b9a0a32def01d5c1871e5aa804ddcce5494322dedd2a0f043db13"
+        },
+        {
+          "path": "src/app/scalars/contracts.ts",
+          "sha256": "755b73735d01c55e386cd62a7302ef95c47662ef93e1dc9e1172b39770c2575a"
+        },
+        {
+          "path": "src/app/scalars/scalarDefinitions.generated.ts",
+          "sha256": "4e36b4e0f0b5f7f15b9398bedd34f300fce36d9d23609a16060d754c1af51f5d"
+        },
+        {
+          "path": "src/app/types.ts",
+          "sha256": "b0e51324375d4d5aa3e68efccfac7251127a6817541da4045c4a9ced63150d98"
+        },
+        {
+          "path": "src/compiler/contracts/metadata.ts",
+          "sha256": "3a3fdd6033af8ec109221cfbfaa818d7c0f4a212ca4210f77a01b45fc49bc006"
+        },
+        {
+          "path": "src/compiler/contracts/records.ts",
+          "sha256": "633862bd790e3eef34e4791411da97105045fc5cfe099c3908f46f46de4cf536"
+        },
+        {
+          "path": "src/compiler/contracts/retained.ts",
+          "sha256": "3f58c52b7eb8fbe7e8d9e61ffdce08f63ebefbca48f79ce0f50becb78bd0227d"
+        },
+        {
+          "path": "src/compiler/contracts/sheets.ts",
+          "sha256": "83e27fa6fbd3261364171d2de2f1778250b4d193d7b1c2a664136bf40ad525cf"
+        },
+        {
+          "path": "src/compiler/contracts/source.ts",
+          "sha256": "28e8f766f869a32b99f31578855e5c172d2f5972045e5f57f9f2786de425caa7"
+        },
+        {
+          "path": "src/compiler/driver/SourceInterpretationDriver.ts",
+          "sha256": "bba794602fcfd0aef3138a75ba9964cf88a4eba420dce4181df0a7b07303a08d"
+        },
+        {
+          "path": "src/compiler/merging/advancementMetadata.ts",
+          "sha256": "33ad90040788d1ad6df2053946b1911603eb5a466f22a4a11027401f323144d9"
+        },
+        {
+          "path": "src/compiler/merging/classMetadata.ts",
+          "sha256": "72c14623ea7963b8bd13a5dae790a14f459f4d0110c4e20e5a768c5a35a37ed3"
+        },
+        {
+          "path": "src/compiler/merging/companionMetadata.ts",
+          "sha256": "d111d0a0308e973677b2eaccec391bed44f0afbfc5c80b50a742ffd7e4f2d0c5"
+        },
+        {
+          "path": "src/compiler/merging/externalMetadata.ts",
+          "sha256": "e792e1017c098e500d9784ab94165c194e59f1f561297ebff93a87d399201a88"
+        },
+        {
+          "path": "src/compiler/merging/featureEquipmentMetadata.ts",
+          "sha256": "4efc37c9c791dcfc4830444706c30216ebd8f436199f4ee29ca5405f15304f8b"
+        },
+        {
+          "path": "src/compiler/merging/featureMetadata.ts",
+          "sha256": "5fb51b9377cae7371664fa44d6b0cc729a3ab2a62f1b9950c2a46b9fc63846e1"
+        },
+        {
+          "path": "src/compiler/merging/itemMetadata.ts",
+          "sha256": "911ad740a0a79da23788a88a7b81c3e4522e505066b681febfde4a3a2b3db89d"
+        },
+        {
+          "path": "src/compiler/merging/metadataBindings.ts",
+          "sha256": "b9e663fcc8146e1d883749bfc65ff268565f3802988453b0d070c18d9bd6df4a"
+        },
+        {
+          "path": "src/compiler/merging/metadataMerger.ts",
+          "sha256": "add72a5837650b581cec20b59a2c70f662a191126d3461823aec5da94306caab"
+        },
+        {
+          "path": "src/compiler/merging/metadataOwner.ts",
+          "sha256": "322f79aede15c8821f423739752c5a6fc6cbbc016cefdb7b5982e574578b6c42"
+        },
+        {
+          "path": "src/compiler/merging/metadataValidation.ts",
+          "sha256": "c3ad995b38705fc1e5d14c6af66e20740c2f19e4fc6d0a62aeb4e88f8a74c426"
+        },
+        {
+          "path": "src/compiler/merging/sourceCompatibility.ts",
+          "sha256": "9e0640ca9bc0347864a7b7c9970917f2e2e4421751e2e903afe78e235b657a45"
+        },
+        {
+          "path": "src/compiler/normalization/formatDetector.ts",
+          "sha256": "71861223479c5f68edd34eba640f03a2f14833eba86f96f0cbc6d28e301f5953"
+        },
+        {
+          "path": "src/compiler/normalization/markdown.ts",
+          "sha256": "4b3a9f0132183a796bb1de11ec423d64d8445ca4530cdfb9b608df4315d29aa4"
+        },
+        {
+          "path": "src/compiler/normalization/normalizeSource.ts",
+          "sha256": "edae478f1345643899ca9a937c64871a23521296d587b6876ed2de2fb84c77cf"
+        },
+        {
+          "path": "src/compiler/normalization/repairs.ts",
+          "sha256": "8eb5b8c629fe9998c5fe2809c5e2fb146fc9557cd27e8007b5af713dff86d368"
+        },
+        {
+          "path": "src/compiler/normalization/sourceDigest.ts",
+          "sha256": "a25da3b94149a80ba25e4f729fad6e311df0a015bf63a194805b993ed7a79e10"
+        },
+        {
+          "path": "src/compiler/normalization/types.ts",
+          "sha256": "612525099e13998a4682a4dab21f76c7b0ba7a2af4f96ab0436f8a885e39030b"
+        },
+        {
+          "path": "src/compiler/reading/markdownReader.ts",
+          "sha256": "aeab077cef7e3e77d06a7db6a61d41fa84dbf6eb3982df24d697f1e18ea529d2"
+        },
+        {
+          "path": "src/compiler/reading/markdownSyntax.ts",
+          "sha256": "b545519815a68d4b542321da2bdb65744888e274cf9abeb6f020a8c98844bf01"
+        },
+        {
+          "path": "src/compiler/reconstruction/cardContent.ts",
+          "sha256": "f2328fe16d4f24f5c8f8ee62f46591d067e93cd36c9e92d91932bd1f1af1ec4c"
+        },
+        {
+          "path": "src/compiler/reconstruction/classRecords.ts",
+          "sha256": "daf2c12a41182e2ab43afe79f873ddd272350372a5432b94646145c902946a34"
+        },
+        {
+          "path": "src/compiler/reconstruction/equipmentRecords.ts",
+          "sha256": "b0bf1e090f33e996106c2e0d96de7fa7dc6464e7ec8c0b8f3ffc3c90d747bca7"
+        },
+        {
+          "path": "src/compiler/reconstruction/externalRecords.ts",
+          "sha256": "eb5ea33b564359d04e0624e1d4f9abe5e295e3ab02f50c4f9b57efc812ec3178"
+        },
+        {
+          "path": "src/compiler/reconstruction/proseRecords.ts",
+          "sha256": "bedb903e3a35c3e1d5d75973a19ea5d6b223a6cd42b990e2fcb589fa4fc4445f"
+        },
+        {
+          "path": "src/compiler/reconstruction/recordIdentity.ts",
+          "sha256": "3b5f2db431e10cc6e0c06eb75fb2bbfc0ae41dace502db2c00441a7d3de0a50c"
+        },
+        {
+          "path": "src/compiler/reconstruction/recordReconstructor.ts",
+          "sha256": "0dc7080bdc54fe1612c0582902a4a64c69961315969134afa98409c09f16428f"
+        },
+        {
+          "path": "src/compiler/reconstruction/sourceAggregation.ts",
+          "sha256": "d4d7f8703b5f844f11a4421c9259359e3daae3628345adcad48eca9e19b44ff4"
+        },
+        {
+          "path": "src/compiler/reconstruction/sourceItems.ts",
+          "sha256": "5e246faa404747a42d7a2822b77ab1e3c962986ea5bd24e6c6dc7b7ab1475be1"
+        },
+        {
+          "path": "src/compiler/reconstruction/sourcePartsLookup.ts",
+          "sha256": "0300e4f978c84aedfe7bc40af6d976da73d62faf3a231b6016f65b11cb990fa5"
+        },
+        {
+          "path": "src/compiler/retained/retainedFingerprint.ts",
+          "sha256": "fe901ec7fc853a3cff03d002467f96ae0903b11736b2d03efb8e2edb2bd6c6d2"
+        },
+        {
+          "path": "src/compiler/retained/retainedMetadataPreparer.ts",
+          "sha256": "ea5273da2594f60c81c8bb69eb2f603e97ecd7a50ec9581f46e15c882c68ea2e"
+        },
+        {
+          "path": "src/compiler/retained/retainedMetadataResolver.ts",
+          "sha256": "786a83be77014cbc20a3c2912e95d52f3511ced56d87b53f8f2145c34453516f"
+        },
+        {
+          "path": "src/compiler/retained/retainedMetadataValidation.ts",
+          "sha256": "67fa1fc3216b378dffd186223183f9b47bb426cd4a4d452be936bb5fd5dc878d"
+        },
+        {
+          "path": "src/compiler/sheets/sheetAssociation.ts",
+          "sha256": "e75be673ec3145f8fdd1ddc5248eb6d76af26506cb5b05414fd44d2152fe292c"
+        },
+        {
+          "path": "src/compiler/sheets/sheetParsing.ts",
+          "sha256": "12f329b4033fbc6e107e29b8cf485c8a344ec14418c29742b0af03c1ee262e5f"
+        },
+        {
+          "path": "src/compiler/sheets/sheetSourceReconstructor.ts",
+          "sha256": "0a28210c8faef4767090f15d87cc81d4a14f53e9123eeac6238dbfcb8fedd270"
+        },
+        {
+          "path": "tools/pack_metadata/retained-display-bindings.json",
+          "sha256": "e6a3667398d3001be44e9fb53746a47e8d77648a98c2e2bff19b82bad0950ff5"
+        },
+        {
+          "path": "tools/pack_metadata/retained-prepared.json",
+          "sha256": "587f778959f49eb55add631b9e31927a0ffe349d22e25ad88c05541db1a8c86f"
+        },
+        {
+          "path": "tools/pack_metadata/retained-release-inventory.json",
+          "sha256": "bedb17d24c73954cdd691941362b29a0ecc81e3032c5e0c79ca08874b5524c9f"
+        },
+        {
+          "path": "tools/pack_metadata/srd-interpreted.json",
+          "sha256": "c09c8e026d30d890394dff1ae44fdb9e2a9f430867f9587b78955cb69e9e00a0"
+        },
+        {
+          "path": "tools/preparation_receipts.mjs",
+          "sha256": "1dde64627fcdfa7afef64f40357f7e51da3114f57321079fb8914e4ef8f68404"
+        },
+        {
+          "path": "tools/prepare_compiler_compatibility.mjs",
+          "sha256": "7ed8d183203c69e97d3808df13b740880dcb62cf76ff8dffa877541b1679adf1"
+        },
+        {
+          "path": "tools/prepare_retained_metadata.mjs",
+          "sha256": "d088fb822e698d4d84af18e1f1b4cb2a02c8baf0eb0e5bc7696f5ff92467b753"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "tools/pack_metadata/compiler-format-compatibility.json",
+          "sha256": "8c9f33369c87b71b1e4d580f2b4a5301c520318877f75f87108e0691ef0431b3"
+        }
+      ]
+    }
+  }
+}

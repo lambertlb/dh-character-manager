@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "rulesVersion": "2.0",
+  "preparation": {
+    "preparationVersion": 1,
+    "driverSchemaVersion": 2,
+    "normalizationRulesVersion": 5,
+    "runtimeActionsSha256": "53b9a98f82150b15547846c5041b791a378acbe07fbfa21e4222dce4810153df",
+    "advancedFormsSha256": "60aef4942b1163f1171a72d5d8501b74c6b7a99aecedce81f78188cc373058e1",
+    "driverSha256": "687429a32017ebc62bb2f2accb24bddc340222361bfc63e3f8251b2a75eeb0cb",
+    "displayPlanSha256": "e6a3667398d3001be44e9fb53746a47e8d77648a98c2e2bff19b82bad0950ff5",
+    "implementationSha256": "8efba73831a60f7bf815de26ae97d896a0b670527be058de2df43eca4f8f7d6d"
+  },
+  "owners": [
+    {
+      "target": {
+        "collection": "classFeatures",
+        "parentIds": [],
+        "localId": "guardian-unstoppable"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.features",
+        "parentIds": [
+          "guardian"
+        ],
+        "localId": "guardian-unstoppable"
+      },
+      "fingerprintRecipe": "original-circle-list-prefixes"
+    },
+    {
+      "target": {
+        "collection": "classFeatures",
+        "parentIds": [],
+        "localId": "ranger-ranger-s-focus"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.features",
+        "parentIds": [
+          "ranger"
+        ],
+        "localId": "ranger-ranger-s-focus"
+      },
+      "fingerprintRecipe": "original-circle-list-prefixes"
+    },
+    {
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-warden-of-the-elements-specialization-elemental-aura"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "druid",
+          "warden-of-the-elements"
+        ],
+        "localId": "subclass-warden-of-the-elements-specialization-elemental-aura"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-vengeance-mastery-nemesis"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "guardian",
+          "vengeance"
+        ],
+        "localId": "subclass-vengeance-mastery-nemesis"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "rogue",
+          "nightwalker"
+        ],
+        "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-primal-origin-mastery-arcane-charge"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "sorcerer",
+          "primal-origin"
+        ],
+        "localId": "subclass-primal-origin-mastery-arcane-charge"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections",
+        "parentIds": [],
+        "localId": "beastform-options"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections",
+        "parentIds": [
+          "druid"
+        ],
+        "localId": "beastform-options"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-beast"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-beast"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-hybrid"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-hybrid"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-beast"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-beast"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-hybrid"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-hybrid"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:powerful-beast"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:powerful-beast"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:winged-beast"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:winged-beast"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mighty-lizard"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mighty-lizard"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:massive-behemoth"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:massive-behemoth"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections",
+        "parentIds": [],
+        "localId": "ranger-companion"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections",
+        "parentIds": [
+          "ranger"
+        ],
+        "localId": "ranger-companion"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:intelligent"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:intelligent"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:light-in-the-dark"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:light-in-the-dark"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:vicious"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:vicious"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:creature-comfort"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:creature-comfort"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:armored"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:armored"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:resilient"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:resilient"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:bonded"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:bonded"
+      },
+      "fingerprintRecipe": "canonical"
+    },
+    {
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:aware"
+      },
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:aware"
+      },
+      "fingerprintRecipe": "canonical"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "definitions": [
+    {"key": "trait.agility", "displayName": "Agility", "category": "trait", "definitionKind": "singleton"},
+    {"key": "trait.strength", "displayName": "Strength", "category": "trait", "definitionKind": "singleton"},
+    {"key": "trait.finesse", "displayName": "Finesse", "category": "trait", "definitionKind": "singleton"},
+    {"key": "trait.instinct", "displayName": "Instinct", "category": "trait", "definitionKind": "singleton"},
+    {"key": "trait.presence", "displayName": "Presence", "category": "trait", "definitionKind": "singleton"},
+    {"key": "trait.knowledge", "displayName": "Knowledge", "category": "trait", "definitionKind": "singleton"},
+    {"key": "combat.evasion", "displayName": "Evasion", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.armor_score", "displayName": "Armor Score", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.major_damage_threshold", "displayName": "Major Threshold", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.severe_damage_threshold", "displayName": "Severe Threshold", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.action_roll", "displayName": "Action Roll", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.reaction_roll", "displayName": "Reaction Roll", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.attack_roll", "displayName": "Attack Roll", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.spellcast", "displayName": "Spellcast", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.damage", "displayName": "Damage", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.proficiency", "displayName": "Proficiency", "category": "combat", "definitionKind": "singleton"},
+    {"key": "class.combo_die_size", "displayName": "Combo Die Size", "category": "class", "definitionKind": "singleton"},
+    {"key": "combat.damage_die_size", "displayName": "Damage Die Size", "category": "combat", "definitionKind": "singleton"},
+    {"key": "combat.attack_range_step", "displayName": "Attack Range Step", "category": "combat", "definitionKind": "singleton"},
+    {"key": "resource.max_hit_points", "displayName": "Max Hit Points", "category": "resource", "definitionKind": "singleton"},
+    {"key": "resource.max_stress", "displayName": "Max Stress", "category": "resource", "definitionKind": "singleton"},
+    {"key": "resource.max_hope", "displayName": "Max Hope Slots", "category": "resource", "definitionKind": "singleton"},
+    {"key": "resource.max_armor_slots", "displayName": "Max Armor Slots", "category": "resource", "definitionKind": "singleton"},
+    {"key": "experience.modifier", "displayName": "Experience", "category": "experience", "definitionKind": "record_target"}
+  ]
+}

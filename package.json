@@ -1,0 +1,50 @@
+{
+  "name": "dh-character-manager",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DH Character Manager character creator and runtime sheet",
+  "type": "module",
+  "scripts": {
+    "validate:pack": "node tools/native_pack.mjs --validate",
+    "prepare:sources": "node tools/native_pack.mjs --fetch-sources",
+    "dev": "vite",
+    "dev:lan": "vite --host 0.0.0.0",
+    "normalize:srd:dev": "node --experimental-strip-types tools/normalize_srd_sources.mjs",
+    "typecheck": "npm run check:scalars && tsc --noEmit",
+    "build:app": "npm run typecheck && npm run check:retained && npm run check:compatibility && npm run check:compiler && vite build",
+    "build:app:single": "npm run typecheck && npm run check:retained && npm run check:compatibility && npm run check:compiler && vite build --mode singlefile",
+    "preview": "vite preview",
+    "build": "node tools/native_pack.mjs --check && npm run build:app:single && node tools/stage_distribution.mjs",
+    "test": "npm run check:scalars && node tests/run-tests.mjs category:unit",
+    "test:all": "node tests/run-tests.mjs all",
+    "test:integration": "node tests/run-tests.mjs category:integration",
+    "test:module": "node tests/run-tests.mjs",
+    "test:suite": "node tests/run-tests.mjs",
+    "test:coverage": "node tests/run-coverage.mjs --all",
+    "test:coverage:module": "node tests/run-coverage.mjs --module",
+    "generate:scalars": "node tools/generate_scalar_definitions.mjs",
+    "check:scalars": "node tools/generate_scalar_definitions.mjs --check",
+    "test:pack": "node tests/run-pack-checks.mjs",
+    "test:timing": "node tools/test_timing_diagnostics.mjs",
+    "lint:complexity": "eslint \"src/**/*.{ts,tsx}\"",
+    "lint": "npm run lint:complexity",
+    "prepare:retained": "node tools/prepare_retained_metadata.mjs",
+    "check:retained": "node tools/prepare_retained_metadata.mjs --check",
+    "prepare:compatibility": "node tools/prepare_compiler_compatibility.mjs --prepare --captures .pack-build/normalized",
+    "check:compatibility": "node tools/prepare_compiler_compatibility.mjs --check",
+    "prepare:compiler": "node tools/prepare_compiler_release.mjs",
+    "check:compiler": "node tools/prepare_compiler_release.mjs --check"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "mitt": "^3.0.1",
+    "pdfjs-dist": "5.7.284"
+  },
+  "devDependencies": {
+    "eslint": "^10.4.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.60.1",
+    "vite": "^7.1.7",
+    "vite-plugin-singlefile": "^2.3.2"
+  }
+}

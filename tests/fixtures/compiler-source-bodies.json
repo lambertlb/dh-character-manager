@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "path": ".pack-build/source-pdfs/Daggerheart-SRD-2.0-2026-08-25.pdf",
+      "bodySha256": "16fab2a621023ae095d55dc55ea5b945312c744cd5253bd269789ea6335bded4"
+    },
+    {
+      "path": ".pack-build/source-pdfs/Character-Sheets-and-Guides-Daggerheart-Aug252026.pdf",
+      "bodySha256": "22341dcce264f455780d30b19484d91f80bd58443b5cacbbec13b9b7472490cc"
+    },
+    {
+      "path": ".pack-build/source-pdfs/Character-Sheets-and-Guides-Hope-and-Fear-2026-07-23.pdf",
+      "bodySha256": "e8bcea7cfc00c327fbb2af0622a41977ff4bdbbc909364b58c1aa526e3d9c96a"
+    }
+  ]
+}

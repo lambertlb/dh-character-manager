@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 3,
+  "rulesVersion": "2.0",
+  "profiles": [
+    {
+      "id": "daggerheart-rules-v2",
+      "role": "rules",
+      "topLevelHeadings": {
+        "domains": "DOMAINS",
+        "classes": "CLASSES",
+        "ancestries": "ANCESTRIES",
+        "communities": "COMMUNITIES",
+        "transformations": "TRANSFORMATIONS",
+        "coreMechanics": "CORE MECHANICS",
+        "equipment": "EQUIPMENT",
+        "runningAdventure": "RUNNING AN ADVENTURE",
+        "appendix": "APPENDIX"
+      },
+      "recordSets": [
+        {
+          "key": "traits",
+          "region": "wholeDocument",
+          "locator": "traitEntries",
+          "idRule": "nameSlug",
+          "emits": "traits"
+        },
+        {
+          "key": "domains",
+          "region": "domains",
+          "locator": "upperHeadingWithAccessSentence",
+          "idRule": "nameSlug",
+          "emits": "domains"
+        },
+        {
+          "key": "characterCreationStartingEquipment",
+          "region": "wholeDocument",
+          "locator": "stepHeadingBullets",
+          "marker": "STEP 5",
+          "heading": "Choose Your Starting Equipment.",
+          "idRule": "sourceScopedSingleton",
+          "emits": "classes.startingInventory"
+        },
+        {
+          "key": "characterCreationStartingValues",
+          "region": "wholeDocument",
+          "locator": "characterStartingValueSentences",
+          "idRule": "sourceScopedSingleton",
+          "emits": [
+            "classes.startingStressSlots",
+            "classes.startingHope"
+          ],
+          "startMarker": "STEP 4",
+          "endMarker": "STEP 5"
+        },
+        {
+          "key": "classes",
+          "region": "classes",
+          "locator": "upperHeadingBeforeDomainsLine",
+          "idRule": "nameSlug",
+          "emits": "classes"
+        },
+        {
+          "key": "classes.hopeFeature",
+          "parent": "classes",
+          "locator": "classHopeFeatureSpan",
+          "idRule": "parentSingleton",
+          "emits": "classes.hopeFeature"
+        },
+        {
+          "key": "classes.backgroundQuestions",
+          "parent": "classes",
+          "locator": "classQuestionBullets",
+          "marker": "BACKGROUND QUESTIONS",
+          "idRule": "parentKindOrdinal",
+          "emits": "classes.backgroundQuestionPrompts"
+        },
+        {
+          "key": "classes.connectionQuestions",
+          "parent": "classes",
+          "locator": "classQuestionBullets",
+          "marker": "CONNECTIONS",
+          "idRule": "parentKindOrdinal",
+          "emits": "classes.connectionQuestionPrompts"
+        },
+        {
+          "key": "classes.features",
+          "parent": "classes",
+          "locator": "namedEntriesBetweenClassFeatureAndSubclassHeadings",
+          "idRule": "parentNameSlug",
+          "emits": "classFeatures",
+          "headers": [
+            "Roll",
+            "Effect"
+          ]
+        },
+        {
+          "key": "classes.subclasses",
+          "parent": "classes",
+          "locator": "upperHeadingBeforePlayTheLine",
+          "idRule": "nameSlug",
+          "emits": "subclasses"
+        },
+        {
+          "key": "classes.subclasses.stageCards",
+          "parent": "classes.subclasses",
+          "locator": "stageFeatureHeadings",
+          "idRule": "subclassStageCard",
+          "emits": "cards",
+          "headers": [
+            "Roll",
+            "Phase",
+            "Effect"
+          ]
+        },
+        {
+          "key": "classes.externalSections",
+          "parent": "classes",
+          "locator": "trailingReferencedUpperHeading",
+          "idRule": "nameSlug",
+          "emits": "externalRulesSections"
+        },
+        {
+          "key": "classes.externalSections.options",
+          "parent": "classes.externalSections",
+          "locator": "externalOptionHeadingOrRow",
+          "idRule": "parentLocalOption",
+          "emits": "externalRulesSections.options",
+          "tierPattern": "TIER <number>"
+        },
+        {
+          "key": "classes.externalSections.options.features",
+          "parent": "classes.externalSections.options",
+          "locator": "namedFeatureWithinOption",
+          "idRule": "parentLocalFeature",
+          "emits": "externalRulesSections.options.features"
+        },
+        {
+          "key": "classes.externalSections.sections",
+          "parent": "classes.externalSections",
+          "locator": "externalSubsectionHeading",
+          "idRule": "parentLocalSection",
+          "emits": "externalRulesSections.sections"
+        },
+        {
+          "key": "classes.externalSections.setupFields",
+          "parent": "classes.externalSections",
+          "locator": "externalSetupFieldLine",
+          "idRule": "parentLocalField",
+          "emits": "externalRulesSections.setupFields",
+          "stepPattern": "STEP <number>:"
+        },
+        {
+          "key": "classes.externalSections.levelUpOptions",
+          "parent": "classes.externalSections",
+          "locator": "externalLevelUpChoiceRow",
+          "idRule": "parentLocalOption",
+          "emits": "externalRulesSections.levelUpOptions",
+          "headingPattern": "LEVELING UP"
+        },
+        {
+          "key": "ancestries",
+          "region": "ancestries",
+          "locator": "upperHeadingBeforeAncestryFeatures",
+          "markers": [
+            "ANCESTRY FEATURE",
+            "ANCESTRY FEATURES"
+          ],
+          "idRule": "nameSlug",
+          "emits": "ancestries"
+        },
+        {
+          "key": "ancestries.features",
+          "parent": "ancestries",
+          "locator": "capitalizedNameColon",
+          "idRule": "parentNameSlug",
+          "emits": "ancestries.features"
+        },
+        {
+          "key": "communities",
+          "region": "communities",
+          "locator": "upperHeadingBeforeCommunityFeature",
+          "marker": "COMMUNITY FEATURE",
+          "idRule": "nameSlug",
+          "emits": "communities"
+        },
+        {
+          "key": "communities.features",
+          "parent": "communities",
+          "locator": "capitalizedNameColon",
+          "idRule": "parentNameSlug",
+          "emits": "communities.feature"
+        },
+        {
+          "key": "transformations",
+          "region": "transformations",
+          "locator": "upperHeadingBeforeTransformationFeatures",
+          "marker": "TRANSFORMATION FEATURES",
+          "idRule": "nameSlug",
+          "emits": "transformations"
+        },
+        {
+          "key": "transformations.features",
+          "parent": "transformations",
+          "locator": "capitalizedNameColonBeforeQuestions",
+          "endMarker": "TRANSFORMATION QUESTIONS",
+          "idRule": "parentNameSlug",
+          "emits": "transformations.features"
+        },
+        {
+          "key": "transformations.questions",
+          "parent": "transformations",
+          "locator": "bulletsAfterHeading",
+          "heading": "TRANSFORMATION QUESTIONS",
+          "idRule": "parentQuestionPromptSlug",
+          "emits": "transformations.questions"
+        },
+        {
+          "key": "conditions",
+          "region": "coreMechanics",
+          "locator": "upperHeadingsBetweenMarkers",
+          "startMarker": "STANDARD CONDITIONS",
+          "endMarker": "TEMPORARY TAGS",
+          "idRule": "nameSlug",
+          "emits": "conditions"
+        },
+        {
+          "key": "domainCards",
+          "region": "appendix",
+          "locator": "levelMetadataUnderDomainHeading",
+          "idRule": "domainCard",
+          "emits": "cards"
+        },
+        {
+          "key": "domainCards.contentBlocks",
+          "parent": "domainCards",
+          "locator": "cardBodyBlocks",
+          "idRule": "parentOrdinal",
+          "emits": "cards.contentBlocks"
+        },
+        {
+          "key": "weapons",
+          "region": "equipmentTables",
+          "locator": "weaponTableRows",
+          "headers": [
+            "Name",
+            "Trait",
+            "Range",
+            "Damage",
+            "Burden",
+            "Feature"
+          ],
+          "idRule": "nameSlug",
+          "emits": "weapons"
+        },
+        {
+          "key": "weapons.features",
+          "parent": "weapons",
+          "locator": "namedEquipmentFeatureClauses",
+          "idRule": "parentOrdinal",
+          "emits": "weapons.features"
+        },
+        {
+          "key": "wheelchairWeapons",
+          "region": "equipmentTables",
+          "locator": "wheelchairTableRows",
+          "headers": [
+            "Name",
+            "Tier",
+            "Trait",
+            "Range",
+            "Damage",
+            "Burden",
+            "Feature"
+          ],
+          "idRule": "nameSlug",
+          "emits": "weapons"
+        },
+        {
+          "key": "armors",
+          "region": "equipmentTables",
+          "locator": "armorTableRows",
+          "headers": [
+            "Name",
+            "Thresholds",
+            "Score",
+            "Feature"
+          ],
+          "idRule": "nameSlug",
+          "emits": "armors"
+        },
+        {
+          "key": "armors.features",
+          "parent": "armors",
+          "locator": "namedEquipmentFeatureClauses",
+          "idRule": "parentOrdinal",
+          "emits": "armors.features"
+        },
+        {
+          "key": "equipmentItems",
+          "region": "equipmentTables",
+          "locator": "lootTableRows",
+          "header": "ROLL Loot description",
+          "idRule": "nameSlug",
+          "emits": "items"
+        },
+        {
+          "key": "starterGearItems",
+          "region": "wholeDocument",
+          "locator": "startingInventoryNamedItems",
+          "parentSection": "characterCreationStartingEquipment",
+          "idRule": "normalizedItemName",
+          "emits": "items",
+          "startMarker": "Add the following items to the Inventory fields",
+          "endMarker": "STEP 6"
+        },
+        {
+          "key": "classItems",
+          "region": "classes",
+          "locator": "classItemsChoiceRows",
+          "marker": "CLASS ITEMS",
+          "idRule": "nameSlug",
+          "emits": "items"
+        }
+      ],
+      "sheetLayouts": [
+        {
+          "pageHeading": "CHARACTER GUIDE",
+          "groups": [
+            {
+              "headings": [
+                "SUGGESTED TRAITS",
+                "INVENTORY",
+                "CHARACTER DESCRIPTION"
+              ]
+            },
+            {
+              "headings": [
+                "BACKGROUND QUESTIONS",
+                "CONNECTIONS"
+              ]
+            },
+            {
+              "headings": [
+                "TIER 2",
+                "TIER 3",
+                "TIER 4"
+              ]
+            }
+          ]
+        },
+        {
+          "pageHeading": "BEASTFORM",
+          "groups": [
+            {
+              "tierPattern": "TIER <number>",
+              "columnCount": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daggerheart-character-sheets-v2",
+      "role": "characterSheets",
+      "topLevelHeadings": {
+        "domains": "DOMAINS",
+        "classes": "CLASSES",
+        "ancestries": "ANCESTRIES",
+        "communities": "COMMUNITIES",
+        "transformations": "TRANSFORMATIONS",
+        "coreMechanics": "CORE MECHANICS",
+        "equipment": "EQUIPMENT",
+        "runningAdventure": "RUNNING AN ADVENTURE",
+        "appendix": "APPENDIX"
+      },
+      "recordSets": [
+        {
+          "key": "spellcastingFocusItems",
+          "region": "classGuides",
+          "locator": "guideSpellCarrierExamples",
+          "idRule": "classSpellcastingFocus",
+          "emits": "items",
+          "startMarker": "THEN DECIDE WHAT YOU CARRY",
+          "endMarker": "YOUR SPELLS IN:"
+        },
+        {
+          "key": "classGuides",
+          "region": "pages",
+          "locator": "asAClassGuidePage",
+          "idRule": "classNameSlug",
+          "emits": "classes"
+        },
+        {
+          "key": "classGuides.suggestedBuild",
+          "parent": "classGuides",
+          "locator": "suggestedTraitAndLoadoutFields",
+          "idRule": "parentSingleton",
+          "emits": [
+            "classes.suggestedTraits",
+            "classes.suggestedLoadout"
+          ]
+        },
+        {
+          "key": "classGuides.classAdvancement",
+          "parent": "classGuides",
+          "locator": "classSpecificTierRows",
+          "idRule": "classTierLabel",
+          "emits": [
+            "classes.advancementOptions",
+            "classes.baseValues",
+            "classes.valueCatalogs"
+          ],
+          "tierMarkers": [
+            "TIER 2",
+            "TIER 3",
+            "TIER 4"
+          ]
+        },
+        {
+          "key": "classSheets",
+          "region": "pages",
+          "locator": "classNameHeadingPage",
+          "idRule": "classNameSlug",
+          "emits": "sheetAssociation"
+        },
+        {
+          "key": "externalSectionSheets",
+          "region": "pages",
+          "locator": "referenceNameTokensPage",
+          "idRule": "nameSlug",
+          "emits": "sheetAssociation"
+        },
+        {
+          "key": "sharedAdvancement",
+          "region": "classGuides",
+          "locator": "tierAndChecklistMarkers",
+          "startMarker": "TIER 4: LEVELS 8",
+          "checklistMarker": "Choose two options from the list below",
+          "idRule": "tierNumber",
+          "emits": "advancement"
+        },
+        {
+          "key": "sharedAdvancement.options",
+          "parent": "sharedAdvancement",
+          "locator": "tierChecklistOptionRows",
+          "idRule": "tierLocalOption",
+          "emits": "advancement.tiers.choice.options",
+          "tierMarkers": [
+            "Tier 2",
+            "Tier 3",
+            "TIER 4"
+          ]
+        },
+        {
+          "key": "sharedAdvancement.fixedBenefits",
+          "parent": "sharedAdvancement",
+          "locator": "tierFixedBenefitRows",
+          "idRule": "tierOrdinal",
+          "emits": "advancement.tiers.fixedBenefits"
+        }
+      ],
+      "sheetLayouts": [
+        {
+          "pageHeading": "CHARACTER GUIDE",
+          "groups": [
+            {
+              "headings": [
+                "SUGGESTED TRAITS",
+                "INVENTORY",
+                "CHARACTER DESCRIPTION"
+              ]
+            },
+            {
+              "headings": [
+                "BACKGROUND QUESTIONS",
+                "CONNECTIONS"
+              ]
+            },
+            {
+              "headings": [
+                "TIER 2",
+                "TIER 3",
+                "TIER 4"
+              ]
+            }
+          ]
+        },
+        {
+          "pageHeading": "BEASTFORM",
+          "groups": [
+            {
+              "tierPattern": "TIER <number>",
+              "columnCount": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "identity": {
+    "slugRule": "lowercase ASCII; replace each run outside a-z and 0-9 with one hyphen; trim edge hyphens",
+    "reviewedIds": [
+      {
+        "recordSet": "transformations.features",
+        "parentName": "Demigod",
+        "name": "Gifted",
+        "id": "demigod-gifted"
+      },
+      {
+        "recordSet": "domainCards",
+        "parentName": "Dread",
+        "name": "Summon Horror",
+        "id": "domain-dread-horror"
+      },
+      {
+        "recordSet": "ancestries.features",
+        "parentName": "Fungril",
+        "name": "Fungril Network",
+        "id": "fungril-network"
+      },
+      {
+        "recordSet": "transformations.questions",
+        "parentName": "Reanimated",
+        "id": "reanimated-question-afragment-of-memory-from-your-first-life-haunts-you-what-is-the-memory-and-why-do-you-think-it-s-important",
+        "nameSha256": "a27b82c9f552d6537fa668a28b0c777fbbac727698e69c6bf26d4f35503ea19c",
+        "nameMatch": "name"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "trait-bonus",
+        "nameSha256": "f71d2656f811e6cce307fd762cd717130b9c4e1c2b90dc83691b9beaa70ef955",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "trait-bonus",
+        "nameSha256": "99366ea46f11df5f60ea6a6b1dd3408b4ebf563604abb85444fbcbfa1e23d550",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "trait-bonus",
+        "nameSha256": "4edac16398cf3e3a87e75a1af68c2b87bc1f85fb3bcc352c846796a85fafc650",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "hit-point-slot",
+        "nameSha256": "b6eff473508cd3e578f74ff1894e94c862f26211d18f9fd5382463ba7cbb0d19",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "hit-point-slot",
+        "nameSha256": "15ad64b5847fed8a8416b4fa4f8c90004ee9aaad1d5f1e0129b5e23e107fec9c",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "hit-point-slot",
+        "nameSha256": "c113358791f425b341a13c8b0c6d075dfa286ba7de2287ed9a7a8d9f21e0af72",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "stress-slot",
+        "nameSha256": "42af430bb725c25ffd7377d52eeb09fc12ba42f80fa1d2f1ab45b08809e72eb2",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "stress-slot",
+        "nameSha256": "3bd822dde3d7525d92815648a93ef9efc31f57c7eb84e091aae8b96c78be25f6",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "stress-slot",
+        "nameSha256": "6157ca9dd1cd2bb1651d7ab0f5b4c74c28c3221a224bad4a8b021ae1279407b3",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "experience-bonus",
+        "nameSha256": "9ef1af1cd83cf91f50b46a6aae289aedd06094483a8a2309b79b7a62fd8e36aa",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "experience-bonus",
+        "nameSha256": "f6b12b07504bace4e0c8d7c1dff8453ca23cb932a0ae78000904c47f6b42e35f",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "experience-bonus",
+        "nameSha256": "785a58b3a5b56c64840a32f012495b840fd753b1add9ff1afae6088496089087",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "evasion-bonus",
+        "nameSha256": "e12406bee7cd86c20dc7ea47912aac2ff1501c7070444d9015cb8477e54dc728",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "evasion-bonus",
+        "nameSha256": "9f55b57045f9d6fca71bf1e00c042f145a8da4de25c731fb3611a2e409ade376",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "evasion-bonus",
+        "nameSha256": "7148684f2d7c69094c1d2d4614a02a4ad56e9ffcf0b2923d08f3af5fdb8e97b9",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "level-update-and-domain-card",
+        "nameSha256": "8d0a05dec0be58cbea873858ea54388d58ecd9d3b01c3580e176f46a34110592",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "level-update-and-domain-card",
+        "nameSha256": "0ea07ac6adbd04a40a8fc2b708bcd034262561f178a77babd2f6fc4125f2e832",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "level-update-and-domain-card",
+        "nameSha256": "852c18ac3ab953d7c3b2be5436ee12890857dff331e1953c81fd969862f298c3",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 2",
+        "id": "domain-card",
+        "nameSha256": "07e1e2bb8080fcb825a57039ae370c7846b1a72689329705933416797a6f79ea",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "domain-card",
+        "nameSha256": "3968d5df4ad6346f15045faa7b64d79d2778d1181927999d5e2834bfa0842fcb",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "domain-card",
+        "nameSha256": "7f7b4893e4e0c9c15287fec5e051b9b50cc66c3bf9574a236ed8cbfc6bdce734",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "subclass-upgrade",
+        "nameSha256": "0ebf30815e62dd11b0cb9a937246ef89fd334137191c374161f5aed64e1055ad",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "subclass-upgrade",
+        "nameSha256": "2d03068a82280e4cbc906a47fcf2e3ff844fe608badbe0372d0ece58633949da",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "proficiency-increase",
+        "nameSha256": "5342f43c344ad5e140a4a952e0599f714939147980a9df2a05b99511a938e1c4",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "proficiency-increase",
+        "nameSha256": "59072457e9090110675475f8dff5bb5d395e30b02e07763c9f59506711c638fc",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 3",
+        "id": "multiclass",
+        "nameSha256": "d28731551d4c86959748cd6360a305da4e0b17bfade11f25d9bec0403b3fb4a7",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "sharedAdvancement.options",
+        "parentName": "Tier 4",
+        "id": "multiclass",
+        "nameSha256": "357883b6e49ea99c3ddc0e4ee53c267994db1e2a04eb3ceb4bede073b28b0ee4",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "classGuides.classAdvancement",
+        "parentName": "Brawler / Tier 2",
+        "id": "brawler-tier-2-combo-die-step",
+        "nameSha256": "a2976878282abca756741fcea47343876a7679f2f21f7d13d5df6cbd79bf9374",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "classGuides.classAdvancement",
+        "parentName": "Brawler / Tier 3",
+        "id": "brawler-tier-3-combo-die-step",
+        "nameSha256": "2de23790695d7d61b619d8d5d1fe123bf91322352ca325a6a4afb9f16a02f8ae",
+        "nameMatch": "clause"
+      },
+      {
+        "recordSet": "classGuides.classAdvancement",
+        "parentName": "Brawler / Tier 4",
+        "id": "brawler-tier-4-combo-die-step",
+        "nameSha256": "165e17921ead76f029864cd2826f775fc18e9df0d66514e3358b4bf241cc1812",
+        "nameMatch": "clause"
+      }
+    ],
+    "joinKey": "target collection/path + ordered parent identities (including advancement tier) + local record ID; sourceId is provenance, not part of canonical join; reject ambiguity or collision within the scope",
+    "rules": {
+      "normalizedItemName": "For starter-gear source inventory names only, remove only one leading indefinite article a/an case-insensitively for identity; preserve source display text. For quantities/units, move the normalized object noun before normalized quantity/unit (`50 Feet of Rope` -> `rope-50-feet`); otherwise nameSlug. Review a new grammar or collision instead of guessing.",
+      "classSpellcastingFocus": "`<class-id>-spellcasting-focus` for a guide example linked to a class spell carrier; preserve its source display name.",
+      "parentSingleton": "`<parent-id>::<record-set-local-slot>` for authoring/locator identity when canonical nested object has no id.",
+      "parentKindOrdinal": "`<parent-id>-<question-kind>-question-<1-based source order>` for canonical class question IDs.",
+      "classTierLabel": "Resolve the complete decoded compact class-specific clause through identity.reviewedIds with recordSet classGuides.classAdvancement and parentName <source class name> / Tier <N>. The reviewed ID retains <class-id>-tier-<tier>-<label-slug>-step. A bounded named-label decoder may retain printed label text only; unknown or ambiguous clauses require review, never a new inferred owner or mechanic.",
+      "tierLocalOption": "For runtime source reconstruction, resolve the complete decoded compact option clause through identity.reviewedIds with recordSet sharedAdvancement.options and parentName Tier <N>; use the reviewed local ID within tier:N. The authoring/review stage chooses the accepted canonical kind and identity; the parser does not infer kind from prose. Unknown or ambiguous clauses require review; no ordinal, substring, keyword, or old-pack fallback.",
+      "parentLocalOption": "For a named external option or level-up row, `<external-section-id>:<source-name-slug>`; local id remains scoped to parent. For an authored action option, use source label slug within its action parent.",
+      "parentLocalFeature": "For a named feature within an option, `source-feature-name-slug` scoped to the option; same local feature name may repeat in other options.",
+      "parentLocalSection": "For numbered `STEP N` subsection, `step-N`; for another source heading, heading slug. Both scoped to external parent.",
+      "parentLocalField": "For a setup field, `<section-or-attack-id>:<accepted canonical field role>`; the role comes from interpreted source meaning and the existing setup/attack contract (e.g. type/value, description/damageType). Unknown role is a review finding.",
+      "parentOrdinal": "Use parent id plus source-order ordinal for locator identity only when canonical child has no id.",
+      "sourceScopedSingleton": "Use source document role + stable section marker as authoring locator; emit no invented pack id.",
+      "parentSemanticLabel": "For a conditional source-named weapon, remove a possessive apostrophe before slugging the source weapon name (`Brawler’s Strike` -> `brawlers-strike`); grant id is a stable semantic label scoped to owning class feature. Definition and grant are reviewed together.",
+      "tierOrdinal": "Use tier plus source-order ordinal for fixed benefit text span; no invented pack id.",
+      "tierNumber": "Use the source tier number as the parent key; tier rows across sheet packages coalesce only when their normalized meaning agrees."
+    }
+  }
+}

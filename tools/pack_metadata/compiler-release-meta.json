@@ -1,0 +1,9 @@
+{
+  "id": "daggerheart-core",
+  "name": "DaggerHeart Core",
+  "version": "2.0.0",
+  "description": "Daggerheart rules and character options compiled from the pinned SRD and character guides.",
+  "compatibility": {
+    "minAppVersion": "0.1.0"
+  }
+}

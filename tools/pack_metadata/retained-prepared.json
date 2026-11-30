@@ -1,0 +1,2058 @@
+{
+  "schemaVersion": 1,
+  "preparation": {
+    "preparationVersion": 1,
+    "driverSchemaVersion": 2,
+    "normalizationRulesVersion": 5,
+    "runtimeActionsSha256": "53b9a98f82150b15547846c5041b791a378acbe07fbfa21e4222dce4810153df",
+    "advancedFormsSha256": "60aef4942b1163f1171a72d5d8501b74c6b7a99aecedce81f78188cc373058e1",
+    "driverSha256": "687429a32017ebc62bb2f2accb24bddc340222361bfc63e3f8251b2a75eeb0cb",
+    "displayPlanSha256": "e6a3667398d3001be44e9fb53746a47e8d77648a98c2e2bff19b82bad0950ff5",
+    "implementationSha256": "8efba73831a60f7bf815de26ae97d896a0b670527be058de2df43eca4f8f7d6d"
+  },
+  "owners": [
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.features",
+        "parentIds": [
+          "guardian"
+        ],
+        "localId": "guardian-unstoppable"
+      },
+      "sourceFingerprint": "sha256:7b486b20bfe3542ae58007a4e45beccaaf18f693543dab050f79cf6b77509e33",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=unstoppable].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Unstoppable",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=unstoppable].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.features",
+            "parentIds": [
+              "guardian"
+            ],
+            "localId": "guardian-unstoppable",
+            "part": "text"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=unstoppable].options[id=unstoppable].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.features",
+            "parentIds": [
+              "guardian"
+            ],
+            "localId": "guardian-unstoppable",
+            "part": "name",
+            "slice": {
+              "start": 0,
+              "end": 11
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=unstoppable].options[id=unstoppable].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.features",
+            "parentIds": [
+              "guardian"
+            ],
+            "localId": "guardian-unstoppable",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 47
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "classFeatures",
+        "parentIds": [],
+        "localId": "guardian-unstoppable"
+      },
+      "data": {
+        "runtimeActions": [
+          {
+            "id": "unstoppable",
+            "usageLimit": {
+              "count": 1
+            },
+            "recharge": {
+              "kind": "long_rest"
+            },
+            "effectExpiration": {
+              "kind": "scene"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "unstoppable",
+                "enhancements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.features",
+        "parentIds": [
+          "ranger"
+        ],
+        "localId": "ranger-ranger-s-focus"
+      },
+      "sourceFingerprint": "sha256:3da6a17909971fbb9d2e52a88799b1ff6742f26a7522a761b2c602646f5a53d9",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=ranger-s-focus].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Ranger's Focus",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=ranger-s-focus].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.features",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-ranger-s-focus",
+            "part": "text"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=ranger-s-focus].options[id=focus].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.features",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-ranger-s-focus",
+            "part": "name",
+            "slice": {
+              "start": 9,
+              "end": 14
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=ranger-s-focus].options[id=focus].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.features",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-ranger-s-focus",
+            "part": "text",
+            "slice": {
+              "start": 50,
+              "end": 149
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "classFeatures",
+        "parentIds": [],
+        "localId": "ranger-ranger-s-focus"
+      },
+      "data": {
+        "runtimeActions": [
+          {
+            "id": "ranger-s-focus",
+            "effectExpiration": {
+              "kind": "manual"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "focus",
+                "enhancements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "druid",
+          "warden-of-the-elements"
+        ],
+        "localId": "subclass-warden-of-the-elements-specialization-elemental-aura"
+      },
+      "sourceFingerprint": "sha256:3b456c2f8e8a7e15e9a6fde3734c2ca0a85a19114443e2f678571468d3e51058",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=elemental-aura].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Elemental Aura",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 519
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=fire].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 152,
+              "end": 156
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=fire].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 152,
+              "end": 233
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=earth].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 236,
+              "end": 241
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=earth].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 236,
+              "end": 283
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=water].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 286,
+              "end": 291
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=water].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 286,
+              "end": 418
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=air].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 421,
+              "end": 424
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=elemental-aura].options[id=air].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "druid",
+              "warden-of-the-elements"
+            ],
+            "localId": "subclass-warden-of-the-elements-specialization-elemental-aura",
+            "part": "text",
+            "slice": {
+              "start": 421,
+              "end": 519
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-warden-of-the-elements-specialization-elemental-aura"
+      },
+      "data": {
+        "runtimeActions": [
+          {
+            "id": "elemental-aura",
+            "usageLimit": {
+              "count": 1
+            },
+            "recharge": {
+              "kind": "next_rest"
+            },
+            "effectExpiration": {
+              "kind": "next_rest"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "fire",
+                "enhancements": []
+              },
+              {
+                "id": "earth",
+                "enhancements": []
+              },
+              {
+                "id": "water",
+                "enhancements": []
+              },
+              {
+                "id": "air",
+                "enhancements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "guardian",
+          "vengeance"
+        ],
+        "localId": "subclass-vengeance-mastery-nemesis"
+      },
+      "sourceFingerprint": "sha256:0f17b9075a406d6cdee46f4ca67b8676f6dfd314153a7cb4462f16261b7f3249",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=nemesis].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Nemesis",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=nemesis].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "guardian",
+              "vengeance"
+            ],
+            "localId": "subclass-vengeance-mastery-nemesis",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 223
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=nemesis].options[id=prioritized].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "guardian",
+              "vengeance"
+            ],
+            "localId": "subclass-vengeance-mastery-nemesis",
+            "part": "text",
+            "slice": {
+              "start": 99,
+              "end": 110
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=nemesis].options[id=prioritized].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "guardian",
+              "vengeance"
+            ],
+            "localId": "subclass-vengeance-mastery-nemesis",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 61
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-vengeance-mastery-nemesis"
+      },
+      "data": {
+        "runtimeActions": [
+          {
+            "id": "nemesis",
+            "effectExpiration": {
+              "kind": "next_rest"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "prioritized",
+                "enhancements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "rogue",
+          "nightwalker"
+        ],
+        "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act"
+      },
+      "sourceFingerprint": "sha256:11ef03cc1d58dfbc10fc6737bc50511667a10ca9e7df35641ab433a40a932652",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=vanishing-act].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Vanishing Act",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=vanishing-act].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "rogue",
+              "nightwalker"
+            ],
+            "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 353
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=vanishing-act].options[id=cloaked].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "rogue",
+              "nightwalker"
+            ],
+            "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act",
+            "part": "text",
+            "slice": {
+              "start": 155,
+              "end": 162
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=vanishing-act].options[id=cloaked].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "rogue",
+              "nightwalker"
+            ],
+            "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act",
+            "part": "text",
+            "slice": {
+              "start": 116,
+              "end": 353
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-nightwalker-mastery-fleeting-shadow-vanishing-act"
+      },
+      "data": {
+        "runtimeActions": [
+          {
+            "id": "vanishing-act",
+            "effectExpiration": {
+              "kind": "next_rest"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "cloaked",
+                "enhancements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.subclasses.stageCards",
+        "parentIds": [
+          "sorcerer",
+          "primal-origin"
+        ],
+        "localId": "subclass-primal-origin-mastery-arcane-charge"
+      },
+      "sourceFingerprint": "sha256:0aa7ff71f427dd6f2e38a5302bc0b7fb5b5be2f28f653ecca241254a816c66e5",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=arcane-charge].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Arcane Charge",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=arcane-charge].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "sorcerer",
+              "primal-origin"
+            ],
+            "localId": "subclass-primal-origin-mastery-arcane-charge",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 450
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=arcane-charge].options[id=charged].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "sorcerer",
+              "primal-origin"
+            ],
+            "localId": "subclass-primal-origin-mastery-arcane-charge",
+            "part": "text",
+            "slice": {
+              "start": 99,
+              "end": 106
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=arcane-charge].options[id=charged].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.subclasses.stageCards",
+            "parentIds": [
+              "sorcerer",
+              "primal-origin"
+            ],
+            "localId": "subclass-primal-origin-mastery-arcane-charge",
+            "part": "text",
+            "slice": {
+              "start": 60,
+              "end": 162
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "cards",
+        "parentIds": [],
+        "localId": "subclass-primal-origin-mastery-arcane-charge"
+      },
+      "data": {
+        "runtimeActions": [
+          {
+            "id": "arcane-charge",
+            "effectExpiration": {
+              "kind": "next_long_rest"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "charged",
+                "enhancements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections",
+        "parentIds": [
+          "druid"
+        ],
+        "localId": "beastform-options"
+      },
+      "sourceFingerprint": "sha256:631ef04b63e94708ed98a9c590b051e05d50e06c1ae1c159368ddabcca36e623",
+      "sourceBindings": [
+        {
+          "destination": "actionLabel",
+          "reviewedLiteral": {
+            "value": "Beast Form",
+            "basis": "retained-form-activation-display"
+          }
+        },
+        {
+          "destination": "activationModes[id=standard].label",
+          "reviewedLiteral": {
+            "value": "Mark 1 Stress",
+            "basis": "retained-form-activation-display"
+          }
+        },
+        {
+          "destination": "activationModes[id=evolution].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.hopeFeature",
+            "parentIds": [
+              "druid"
+            ],
+            "localId": "druid::hopeFeature",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 12
+            }
+          }
+        },
+        {
+          "destination": "activationModes[id=evolution].input.label",
+          "reviewedLiteral": {
+            "value": "Character trait",
+            "basis": "retained-trait-target-display"
+          }
+        },
+        {
+          "destination": "activationModes[id=evolution].input.enhancements[id=evolution-trait-bonus].name",
+          "reviewedLiteral": {
+            "value": "Evolution Trait Bonus",
+            "basis": "retained-form-activation-display"
+          }
+        },
+        {
+          "destination": "activationModes[id=evolution].input.enhancements[id=evolution-trait-bonus].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.hopeFeature",
+            "parentIds": [
+              "druid"
+            ],
+            "localId": "druid::hopeFeature",
+            "part": "text",
+            "slice": {
+              "start": 69,
+              "end": 151
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections",
+        "parentIds": [],
+        "localId": "beastform-options"
+      },
+      "data": {
+        "kind": "optionCatalog",
+        "activationModes": [
+          {
+            "id": "standard",
+            "source": {
+              "sourceKind": "classFeature",
+              "sourceId": "druid-beastform"
+            },
+            "costs": [
+              {
+                "resource": "stress",
+                "operation": "mark",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "id": "evolution",
+            "source": {
+              "sourceKind": "classHopeFeature",
+              "sourceId": "druid"
+            },
+            "costs": [
+              {
+                "resource": "hope",
+                "operation": "spend",
+                "amount": 3
+              }
+            ],
+            "waivesModeId": "standard",
+            "input": {
+              "id": "trait-bonus",
+              "kind": "singleton_scalar",
+              "category": "trait",
+              "required": true,
+              "enhancements": [
+                {
+                  "id": "evolution-trait-bonus",
+                  "duration": {
+                    "kind": "persistent"
+                  },
+                  "profile": {
+                    "scope": "primary"
+                  },
+                  "effects": [
+                    {
+                      "type": "modifier",
+                      "target": {
+                        "kind": "selected_target"
+                      },
+                      "operation": "add",
+                      "amount": {
+                        "kind": "fixed",
+                        "value": 1
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "runtimeCapabilities": [
+          {
+            "id": "weapon-attacks",
+            "state": "unavailable"
+          },
+          {
+            "id": "domain-card-spell-actions",
+            "state": "unavailable"
+          },
+          {
+            "id": "equipped-armor-identity",
+            "state": "hidden"
+          },
+          {
+            "id": "inventory-summary",
+            "state": "hidden"
+          },
+          {
+            "id": "primary-armor-mechanics",
+            "state": "retained"
+          }
+        ],
+        "runtimeReminders": [
+          {
+            "id": "base-beastform-rules",
+            "runtimeModeKind": "alternateForm",
+            "sourceKind": "classFeature",
+            "sourceId": "druid-beastform"
+          },
+          {
+            "id": "defender",
+            "runtimeModeKind": "alternateForm",
+            "sourceKind": "subclassCard",
+            "sourceId": "subclass-warden-of-renewal-mastery-defender"
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-beast"
+      },
+      "sourceFingerprint": "sha256:86b2b9f7972a164edd732b588e68fe3714a893b46211934bf6f8dd438d915e3a",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-beast"
+      },
+      "data": {
+        "composition": {
+          "kind": "evolved",
+          "eligibleSourceTiers": [
+            1
+          ],
+          "sourceOptionCount": 1,
+          "retainsSourceOption": true,
+          "damageBonus": 6,
+          "sourceTraitBonus": 1,
+          "evasionBonus": 2
+        }
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-hybrid"
+      },
+      "sourceFingerprint": "sha256:132524c0f2b486eb1ec2521158563ff3aa6eb6296edf2b60c9b4ac8f75ce00e7",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:legendary-hybrid"
+      },
+      "data": {
+        "composition": {
+          "kind": "hybrid",
+          "eligibleSourceTiers": [
+            1,
+            2
+          ],
+          "sourceOptionCount": 2,
+          "advantageCount": 4,
+          "featureCount": 2,
+          "additionalActivationCosts": [
+            {
+              "resource": "stress",
+              "operation": "mark",
+              "amount": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-beast"
+      },
+      "sourceFingerprint": "sha256:64ec0097e0cbff2def74603d8f7ceac13e7a5069b53f6a0d6fc6c1f5158d4347",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-beast"
+      },
+      "data": {
+        "composition": {
+          "kind": "evolved",
+          "eligibleSourceTiers": [
+            1,
+            2
+          ],
+          "sourceOptionCount": 1,
+          "retainsSourceOption": true,
+          "damageBonus": 9,
+          "sourceTraitBonus": 2,
+          "evasionBonus": 3,
+          "damageDieSteps": 1
+        }
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-hybrid"
+      },
+      "sourceFingerprint": "sha256:c16c886159027d36108d653ff11369fe731ead96c6b315fca3f2078e0c6072b9",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mythic-hybrid"
+      },
+      "data": {
+        "composition": {
+          "kind": "hybrid",
+          "eligibleSourceTiers": [
+            1,
+            2,
+            3
+          ],
+          "sourceOptionCount": 3,
+          "advantageCount": 5,
+          "featureCount": 3,
+          "additionalActivationCosts": [
+            {
+              "resource": "stress",
+              "operation": "mark",
+              "amount": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:powerful-beast"
+      },
+      "sourceFingerprint": "sha256:8f85275bffc0e82b0a8a7c336438a0541ba98a450470b9c7ee9dc8e0a17d2175",
+      "sourceBindings": [
+        {
+          "destination": "features[id=thick-hide].enhancements[id=powerful-beast-thick-hide-damage-thresholds].name",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:powerful-beast",
+            "part": "text",
+            "slice": {
+              "start": 361,
+              "end": 371
+            }
+          }
+        },
+        {
+          "destination": "features[id=thick-hide].enhancements[id=powerful-beast-thick-hide-damage-thresholds].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:powerful-beast",
+            "part": "text",
+            "slice": {
+              "start": 373,
+              "end": 419
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:powerful-beast"
+      },
+      "data": {
+        "features": [
+          {
+            "id": "thick-hide",
+            "enhancements": [
+              {
+                "id": "powerful-beast-thick-hide-damage-thresholds",
+                "duration": {
+                  "kind": "persistent"
+                },
+                "profile": {
+                  "scope": "primary"
+                },
+                "effects": [
+                  {
+                    "type": "modifier",
+                    "target": "combat.major_damage_threshold",
+                    "operation": "add",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 2
+                    }
+                  },
+                  {
+                    "type": "modifier",
+                    "target": "combat.severe_damage_threshold",
+                    "operation": "add",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 2
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:winged-beast"
+      },
+      "sourceFingerprint": "sha256:dc01c1447da0c91e66ffecce576f92778cde736a84c554594d6becc9edc0395b",
+      "sourceBindings": [
+        {
+          "destination": "features[id=hollow-bones].enhancements[id=winged-beast-hollow-bones-damage-thresholds].name",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:winged-beast",
+            "part": "text",
+            "slice": {
+              "start": 385,
+              "end": 397
+            }
+          }
+        },
+        {
+          "destination": "features[id=hollow-bones].enhancements[id=winged-beast-hollow-bones-damage-thresholds].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:winged-beast",
+            "part": "text",
+            "slice": {
+              "start": 399,
+              "end": 447
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:winged-beast"
+      },
+      "data": {
+        "features": [
+          {
+            "id": "hollow-bones",
+            "enhancements": [
+              {
+                "id": "winged-beast-hollow-bones-damage-thresholds",
+                "duration": {
+                  "kind": "persistent"
+                },
+                "profile": {
+                  "scope": "primary"
+                },
+                "effects": [
+                  {
+                    "type": "modifier",
+                    "target": "combat.major_damage_threshold",
+                    "operation": "subtract",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 2
+                    }
+                  },
+                  {
+                    "type": "modifier",
+                    "target": "combat.severe_damage_threshold",
+                    "operation": "subtract",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 2
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mighty-lizard"
+      },
+      "sourceFingerprint": "sha256:b1fc6468f3b81f9d4f11149debac22246c020c47d71a1a6c624832ec27735990",
+      "sourceBindings": [
+        {
+          "destination": "features[id=physical-defense].enhancements[id=mighty-lizard-physical-defense-damage-thresholds].name",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:mighty-lizard",
+            "part": "text",
+            "slice": {
+              "start": 147,
+              "end": 163
+            }
+          }
+        },
+        {
+          "destination": "features[id=physical-defense].enhancements[id=mighty-lizard-physical-defense-damage-thresholds].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:mighty-lizard",
+            "part": "text",
+            "slice": {
+              "start": 165,
+              "end": 211
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:mighty-lizard"
+      },
+      "data": {
+        "features": [
+          {
+            "id": "physical-defense",
+            "enhancements": [
+              {
+                "id": "mighty-lizard-physical-defense-damage-thresholds",
+                "duration": {
+                  "kind": "persistent"
+                },
+                "profile": {
+                  "scope": "primary"
+                },
+                "effects": [
+                  {
+                    "type": "modifier",
+                    "target": "combat.major_damage_threshold",
+                    "operation": "add",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 3
+                    }
+                  },
+                  {
+                    "type": "modifier",
+                    "target": "combat.severe_damage_threshold",
+                    "operation": "add",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 3
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.options",
+        "parentIds": [
+          "druid",
+          "beastform-options"
+        ],
+        "localId": "beastform-options:massive-behemoth"
+      },
+      "sourceFingerprint": "sha256:5877d78ffb39ce118020475db08cf3c91feb47f1f979b975314a45d52fa744c3",
+      "sourceBindings": [
+        {
+          "destination": "features[id=undaunted].enhancements[id=massive-behemoth-undaunted-damage-thresholds].name",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:massive-behemoth",
+            "part": "text",
+            "slice": {
+              "start": 476,
+              "end": 485
+            }
+          }
+        },
+        {
+          "destination": "features[id=undaunted].enhancements[id=massive-behemoth-undaunted-damage-thresholds].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.options",
+            "parentIds": [
+              "druid",
+              "beastform-options"
+            ],
+            "localId": "beastform-options:massive-behemoth",
+            "part": "text",
+            "slice": {
+              "start": 487,
+              "end": 537
+            }
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.options",
+        "parentIds": [
+          "beastform-options"
+        ],
+        "localId": "beastform-options:massive-behemoth"
+      },
+      "data": {
+        "features": [
+          {
+            "id": "undaunted",
+            "enhancements": [
+              {
+                "id": "massive-behemoth-undaunted-damage-thresholds",
+                "duration": {
+                  "kind": "persistent"
+                },
+                "profile": {
+                  "scope": "primary"
+                },
+                "effects": [
+                  {
+                    "type": "modifier",
+                    "target": "combat.major_damage_threshold",
+                    "operation": "add",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 2
+                    }
+                  },
+                  {
+                    "type": "modifier",
+                    "target": "combat.severe_damage_threshold",
+                    "operation": "add",
+                    "amount": {
+                      "kind": "fixed",
+                      "value": 2
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections",
+        "parentIds": [
+          "ranger"
+        ],
+        "localId": "ranger-companion"
+      },
+      "sourceFingerprint": "sha256:861e70957d5f485af0da38a52b57aa2788689a9746829dd5df3ad6d9b2b700ef",
+      "sourceBindings": [
+        {
+          "destination": "valueCatalogs[id=damage-die-size].values[sourceOrder=1].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-companion",
+            "part": "text",
+            "slice": {
+              "start": 1342,
+              "end": 1344
+            }
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=damage-die-size].values[sourceOrder=2].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-companion",
+            "part": "text",
+            "slice": {
+              "start": 3220,
+              "end": 3222
+            }
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=damage-die-size].values[sourceOrder=3].label",
+          "reviewedLiteral": {
+            "value": "d10",
+            "basis": "retained-companion-value-catalog-display"
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=damage-die-size].values[sourceOrder=4].label",
+          "reviewedLiteral": {
+            "value": "d12",
+            "basis": "retained-companion-value-catalog-display"
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=attack-range-step].values[sourceOrder=1].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-companion",
+            "part": "text",
+            "slice": {
+              "start": 1364,
+              "end": 1369
+            }
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=attack-range-step].values[sourceOrder=2].label",
+          "reviewedLiteral": {
+            "value": "Very Close",
+            "basis": "retained-companion-value-catalog-display"
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=attack-range-step].values[sourceOrder=3].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-companion",
+            "part": "text",
+            "slice": {
+              "start": 3224,
+              "end": 3229
+            }
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=attack-range-step].values[sourceOrder=4].label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections",
+            "parentIds": [
+              "ranger"
+            ],
+            "localId": "ranger-companion",
+            "part": "text",
+            "slice": {
+              "start": 3233,
+              "end": 3236
+            }
+          }
+        },
+        {
+          "destination": "valueCatalogs[id=attack-range-step].values[sourceOrder=5].label",
+          "reviewedLiteral": {
+            "value": "Very Far",
+            "basis": "retained-companion-value-catalog-display"
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections",
+        "parentIds": [],
+        "localId": "ranger-companion"
+      },
+      "data": {
+        "kind": "subsystemSheet",
+        "createsRuntimeProfile": {
+          "baseValues": {
+            "combat.evasion": 10,
+            "resource.max_stress": 3,
+            "combat.damage_die_size": 6,
+            "combat.attack_range_step": 0
+          }
+        },
+        "experiences": {
+          "ruleSectionIds": [
+            "rules-using-spellcast-rolls-hope-and-experiences"
+          ]
+        },
+        "attack": {
+          "ruleSectionIds": [
+            "rules-attacking-with-your-companion"
+          ]
+        },
+        "valueCatalogs": [
+          {
+            "id": "damage-die-size",
+            "values": [
+              {
+                "value": 6
+              },
+              {
+                "value": 8
+              },
+              {
+                "value": 10
+              },
+              {
+                "value": 12
+              }
+            ]
+          },
+          {
+            "id": "attack-range-step",
+            "values": [
+              {
+                "value": 0
+              },
+              {
+                "value": 1
+              },
+              {
+                "value": 2
+              },
+              {
+                "value": 3
+              },
+              {
+                "value": 4
+              }
+            ]
+          }
+        ],
+        "counterPolicies": [
+          {
+            "id": "stress",
+            "maximumKey": "resource.max_stress",
+            "stateField": "markedStress",
+            "recoveries": [
+              {
+                "trigger": "long_rest_start",
+                "amount": {
+                  "kind": "fixed",
+                  "value": 1
+                }
+              },
+              {
+                "trigger": "primary_downtime_stress_cleared",
+                "amount": {
+                  "kind": "matching_amount"
+                }
+              }
+            ],
+            "markOnDamage": 1,
+            "unavailableWhenFull": true
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:intelligent"
+      },
+      "sourceFingerprint": "sha256:aefda7f6ff4dddf30129975a960900fd43d1a83fe7c9657545ca5a56d889643e",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:intelligent"
+      },
+      "data": {
+        "maxSelections": 3
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:light-in-the-dark"
+      },
+      "sourceFingerprint": "sha256:0de972bf480063283a7c90d74157eb42171168bb927112926ca97066b4e35afd",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:light-in-the-dark"
+      },
+      "data": {
+        "maxSelections": 1
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:vicious"
+      },
+      "sourceFingerprint": "sha256:474ab5a79fe50116f30d6b94e4cfd8e7942bdc7f9673de6ed61daf525abbe370",
+      "sourceBindings": [
+        {
+          "destination": "choice.input.label",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.levelUpOptions",
+            "parentIds": [
+              "ranger",
+              "ranger-companion"
+            ],
+            "localId": "ranger-companion:vicious",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 8
+            }
+          }
+        },
+        {
+          "destination": "choice.options[id=damage-die].label",
+          "reviewedLiteral": {
+            "value": "Damage die",
+            "basis": "retained-companion-choice-display"
+          }
+        },
+        {
+          "destination": "choice.options[id=range].label",
+          "reviewedLiteral": {
+            "value": "Range",
+            "basis": "retained-companion-choice-display"
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:vicious"
+      },
+      "data": {
+        "maxSelections": 3,
+        "choice": {
+          "input": {
+            "kind": "choice",
+            "required": true
+          },
+          "options": [
+            {
+              "id": "damage-die",
+              "resolution": {
+                "kind": "scalar_step",
+                "target": "combat.damage_die_size",
+                "catalogId": "damage-die-size",
+                "direction": 1
+              }
+            },
+            {
+              "id": "range",
+              "resolution": {
+                "kind": "scalar_step",
+                "target": "combat.attack_range_step",
+                "catalogId": "attack-range-step",
+                "direction": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:creature-comfort"
+      },
+      "sourceFingerprint": "sha256:e69f5aca29ce74dc434c7186e1ef738e098741e9c9e5649ce54caf5338e804b3",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=creature-comfort].activationLabel",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.levelUpOptions",
+            "parentIds": [
+              "ranger",
+              "ranger-companion"
+            ],
+            "localId": "ranger-companion:creature-comfort",
+            "part": "name",
+            "slice": {
+              "start": 0,
+              "end": 16
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=creature-comfort].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.levelUpOptions",
+            "parentIds": [
+              "ranger",
+              "ranger-companion"
+            ],
+            "localId": "ranger-companion:creature-comfort",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 150
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=creature-comfort].options[id=gain-hope].label",
+          "reviewedLiteral": {
+            "value": "Gain a Hope",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=creature-comfort].options[id=gain-hope].sourceText",
+          "reviewedLiteral": {
+            "value": "Gain a Hope.",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=creature-comfort].options[id=clear-stress].label",
+          "reviewedLiteral": {
+            "value": "Both clear a Stress",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=creature-comfort].options[id=clear-stress].sourceText",
+          "reviewedLiteral": {
+            "value": "You and your companion both clear a Stress.",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:creature-comfort"
+      },
+      "data": {
+        "maxSelections": 1,
+        "runtimeActions": [
+          {
+            "id": "creature-comfort",
+            "usageLimit": {
+              "count": 1
+            },
+            "recharge": {
+              "kind": "next_rest"
+            },
+            "effectExpiration": {
+              "kind": "manual"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "gain-hope",
+                "enhancements": [],
+                "outcomes": [
+                  {
+                    "kind": "adjust_primary_resource",
+                    "resource": "hope",
+                    "operation": "add",
+                    "amount": 1
+                  }
+                ]
+              },
+              {
+                "id": "clear-stress",
+                "enhancements": [],
+                "outcomes": [
+                  {
+                    "kind": "adjust_primary_resource",
+                    "resource": "stress",
+                    "operation": "subtract",
+                    "amount": 1
+                  },
+                  {
+                    "kind": "adjust_profile_counter",
+                    "stateField": "markedStress",
+                    "operation": "subtract",
+                    "amount": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:armored"
+      },
+      "sourceFingerprint": "sha256:0c3f1633c7568bdafbc37c9a59bfbc1bf4ce9638c28d997979b856667919c3fd",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=armored-alternative].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Armored",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=armored-alternative].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.levelUpOptions",
+            "parentIds": [
+              "ranger",
+              "ranger-companion"
+            ],
+            "localId": "ranger-companion:armored",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 110
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=armored-alternative].options[id=mark-armor-slot].label",
+          "reviewedLiteral": {
+            "value": "Mark an Armor Slot",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=armored-alternative].options[id=mark-armor-slot].sourceText",
+          "reviewedLiteral": {
+            "value": "Mark one primary Armor Slot instead of Companion Stress.",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:armored"
+      },
+      "data": {
+        "maxSelections": 1,
+        "runtimeActions": [
+          {
+            "id": "armored-alternative",
+            "effectExpiration": {
+              "kind": "manual"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "mark-armor-slot",
+                "enhancements": [],
+                "outcomes": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:resilient"
+      },
+      "sourceFingerprint": "sha256:dbeb9de7a14417e2b821876482b5f43a54ff0dc99d1847e2dedfa7225e215352",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:resilient"
+      },
+      "data": {
+        "maxSelections": 3
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:bonded"
+      },
+      "sourceFingerprint": "sha256:12245d5845b8f8d2c37afa40cc34b8db0e26d7e24029e869aa05cfe9b82cbc8e",
+      "sourceBindings": [
+        {
+          "destination": "runtimeActions[id=bonded-reminder].activationLabel",
+          "reviewedLiteral": {
+            "value": "Activate Bonded",
+            "basis": "retained-runtime-action-activation-label"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=bonded-reminder].sourceText",
+          "source": {
+            "sourceId": "daggerheart-srd-2.0",
+            "recordSet": "classes.externalSections.levelUpOptions",
+            "parentIds": [
+              "ranger",
+              "ranger-companion"
+            ],
+            "localId": "ranger-companion:bonded",
+            "part": "text",
+            "slice": {
+              "start": 0,
+              "end": 263
+            }
+          }
+        },
+        {
+          "destination": "runtimeActions[id=bonded-reminder].options[id=bonded-reminder].label",
+          "reviewedLiteral": {
+            "value": "Resolve Bonded",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        },
+        {
+          "destination": "runtimeActions[id=bonded-reminder].options[id=bonded-reminder].sourceText",
+          "reviewedLiteral": {
+            "value": "Resolve Bonded using the rule text.",
+            "basis": "retained-companion-runtime-guidance"
+          }
+        }
+      ],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:bonded"
+      },
+      "data": {
+        "maxSelections": 1,
+        "runtimeActions": [
+          {
+            "id": "bonded-reminder",
+            "effectExpiration": {
+              "kind": "manual"
+            },
+            "selectionCount": 1,
+            "options": [
+              {
+                "id": "bonded-reminder",
+                "enhancements": [],
+                "outcomes": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": {
+        "sourceId": "daggerheart-srd-2.0",
+        "recordSet": "classes.externalSections.levelUpOptions",
+        "parentIds": [
+          "ranger",
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:aware"
+      },
+      "sourceFingerprint": "sha256:2b87aff37611d8fcce33cc8ba8f69b1d72641efc51a781749d6ac4b180fabba5",
+      "sourceBindings": [],
+      "target": {
+        "collection": "externalRulesSections.levelUpOptions",
+        "parentIds": [
+          "ranger-companion"
+        ],
+        "localId": "ranger-companion:aware"
+      },
+      "data": {
+        "maxSelections": 3
+      }
+    }
+  ]
+}

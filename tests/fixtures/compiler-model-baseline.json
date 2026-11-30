@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "canonicalModelSha256": "f61e36243d9f66924a53c29ffced49e23a9b7c8c9667c07382f626257df9e436",
+  "recordCount": 1074,
+  "collectionCounts": {
+    "ancestries": 25,
+    "armors": 69,
+    "cards": 288,
+    "classFeatures": 23,
+    "classes": 13,
+    "communities": 15,
+    "conditions": 3,
+    "domains": 10,
+    "externalRulesSections": 3,
+    "items": 271,
+    "subclasses": 26,
+    "traits": 6,
+    "transformations": 6,
+    "weapons": 316
+  }
+}
